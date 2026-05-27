@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PromoHunt — Melhores Ofertas do Dia</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: { 50:'#fff7ed', 100:'#ffedd5', 500:'#f97316', 600:'#ea580c', 700:'#c2410c' },
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <!-- Header -->
+  <header class="bg-primary-600 text-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-2xl">🔥</span>
+        <span class="text-xl font-bold tracking-tight">PromoHunt</span>
+      </div>
+      <nav class="hidden sm:flex gap-6 text-sm font-medium">
+        <a href="#ofertas" class="hover:text-primary-100 transition">Ofertas</a>
+        <a href="#categorias" class="hover:text-primary-100 transition">Categorias</a>
+        <a href="#sobre" class="hover:text-primary-100 transition">Sobre</a>
+      </nav>
+      <span class="text-xs bg-white text-primary-600 font-bold px-3 py-1 rounded-full">Novidades diárias</span>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-primary-600 to-orange-400 text-white py-14 px-4">
+    <div class="max-w-3xl mx-auto text-center">
+      <h1 class="text-4xl sm:text-5xl font-extrabold mb-4 leading-tight">
+        As melhores promoções, <br class="hidden sm:block"/> reunidas em um só lugar 🛍️
+      </h1>
+      <p class="text-lg text-orange-100 mb-8">Garimpamos ofertas incríveis do AliExpress e Amazon todos os dias. Economize de verdade.</p>
+      <a href="#ofertas" class="bg-white text-primary-600 font-bold px-8 py-3 rounded-full hover:bg-orange-50 transition shadow-md inline-block">
+        Ver ofertas agora
+      </a>
+    </div>
+  </section>
+
+  <!-- Categorias -->
+  <section id="categorias" class="max-w-5xl mx-auto px-4 py-10">
+    <h2 class="text-2xl font-bold mb-6 text-gray-700">📂 Categorias</h2>
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+      <div class="bg-white rounded-xl shadow p-4 flex flex-col items-center gap-2 hover:shadow-md transition cursor-pointer">
+        <span class="text-4xl">📱</span>
+        <span class="font-semibold text-sm text-gray-600">Eletrônicos</span>
+      </div>
+      <div class="bg-white rounded-xl shadow p-4 flex flex-col items-center gap-2 hover:shadow-md transition cursor-pointer">
+        <span class="text-4xl">👗</span>
+        <span class="font-semibold text-sm text-gray-600">Moda</span>
+      </div>
+      <div class="bg-white rounded-xl shadow p-4 flex flex-col items-center gap-2 hover:shadow-md transition cursor-pointer">
+        <span class="text-4xl">🏠</span>
+        <span class="font-semibold text-sm text-gray-600">Casa & Decoração</span>
+      </div>
+      <div class="bg-white rounded-xl shadow p-4 flex flex-col items-center gap-2 hover:shadow-md transition cursor-pointer">
+        <span class="text-4xl">🎮</span>
+        <span class="font-semibold text-sm text-gray-600">Games & Geek</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ofertas -->
+  <section id="ofertas" class="max-w-5xl mx-auto px-4 pb-14">
+    <h2 class="text-2xl font-bold mb-6 text-gray-700">🔥 Ofertas em Destaque</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="cards-container">
+      <!-- Cards gerados via JS -->
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="bg-white border-t py-12 px-4">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-2xl font-bold mb-3 text-gray-700">Sobre o PromoHunt</h2>
+      <p class="text-gray-500 leading-relaxed">
+        O PromoHunt é um agregador de promoções focado em trazer as melhores ofertas do AliExpress e Amazon para o público brasileiro. 
+        Nosso objetivo é te ajudar a economizar com produtos de qualidade, selecionados manualmente e atualizados todos os dias.
+        Alguns links podem ser de afiliados — isso nos ajuda a manter o site no ar sem custo para você.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-gray-400 text-center py-6 text-sm">
+    <p>© 2025 PromoHunt. Feito com ❤️ para quem ama uma boa oferta.</p>
+    <p class="mt-1 text-xs text-gray-500">Este site utiliza links de afiliados. Os preços podem variar.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
